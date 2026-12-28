@@ -1,0 +1,20 @@
+{
+  "name": "dedi_link",
+  "package": "dedi_link",
+  "version": "1.0.0",
+  "title": "مكتبة dedi_link للغة APL",
+  "description": "مكتبة dedi_link للغة APL. كلمات عربية للغة APL تلف حزمة dedi_link.",
+  "entry": "dedi_link_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dedi_link"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dedi_link"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dedi_link"
+}
