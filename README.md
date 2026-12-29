@@ -1,3 +1,5 @@
+Last updated: 2026-12-28
+
 # مكتبة dedi_link للغة APL
 
 مكتبة dedi_link للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `dedi_link`.
